@@ -1,1 +1,6 @@
-# IoT-sensor-of-machinery-dynamic-state
+Project of IoT sensor of machinery dynamic state.
+
+The thesis involves the design, integration, programming, and commissioning of an intelligent vibration sensor intended for monitoring the technical condition of machinery. As part of the project, a complete measurement system was developed based on the ESP32‑S3 microcontroller and the ADXL345 MEMS accelerometer, with software implemented using the ESP‑IDF framework. Communication with the sensor was realized using two interfaces — I²C and SPI — followed by a comparative analysis of their functionality and performance. The microcontroller performs cyclic acquisition of vibration signals, processes them locally, and transmits the calculated diagnostic parameters to a server using the MQTT protocol, where the data are visualized and archived. The final stage of the work included verification tests carried out both on a laboratory vibration exciter and on a selected real‑world machine. The obtained results confirmed the correct operation of the developed system and its suitability for applications related to machine condition monitoring
+
+Keywords:	
+Machine condition monitoring, ESP32‑S3, ESP‑IDF, accelerometer, ADXL345, MEMS, I²C bus, SPI bus, FreeRTOS,  vibration analysis, estimates, MQTT, IoT.
