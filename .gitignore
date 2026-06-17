@@ -1,0 +1,42 @@
+# ESP-IDF build system
+/build/
+sdkconfig.old
+sdkconfig.defaults
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# ESP-IDF Python environment
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env/
+.venv/
+
+# ESP-IDF tools
+tools/idf_monitor.py
+tools/idf.py
+tools/kconfig_new/
+tools/kconfig_old/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# VSCode / CLion / IDE files
+.vscode/
+.idea/
+
+# Generated flash images
+*.bin
+*.elf
+*.map
+*.hex
+*.img
+*.dump
+
+# Partition table outputs
+partition_table/
